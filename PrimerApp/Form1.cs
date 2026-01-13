@@ -30,7 +30,7 @@ namespace PrimerApp
         //PRACTICA 2
         private void btnBoton_Click(object sender, EventArgs e)
         {
-            // MessageBox.Show("Se disparo el evento click", "Atencion!");
+            // MessageBox.Show("Se disparo el  evento click", "Atencion!");
             // this.BackColor = Color.Blue;
 
             MouseEventArgs click = (MouseEventArgs)e;
